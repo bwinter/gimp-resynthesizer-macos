@@ -1,0 +1,5 @@
+gimp-*/
+resynth-build/
+resynthesizer/
+cleanup-build-deps.sh
+*.tar.xz
